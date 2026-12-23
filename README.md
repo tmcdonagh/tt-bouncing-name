@@ -81,10 +81,14 @@ make strict   # also checks that it bounces exactly as designed
 
 `make strict` stops passing once you change how the design looks or moves. That's fine.
 
+## AI Usage
+
+This project uses AI heavily. Thomas McDonagh came up with the idea, chose what it should do and approved the design. Claude (Opus 5.6) wrote the Verilog, the tests and the documentation, apart from the parts listed under Credits.
+
 ## Credits
 
 - The letters come from [font8x8](https://github.com/dhepper/font8x8) by Daniel Hepper, based on IBM's VGA fonts (public domain).
 - `hvsync_generator.v` comes from the [Tiny Tapeout VGA Playground](https://github.com/TinyTapeout/vga-playground) (Apache 2.0), unchanged.
 - The project layout is Tiny Tapeout's [Verilog template](https://github.com/TinyTapeout/ttsky-verilog-template) (Apache 2.0).
 
-Everything else is by Thomas McDonagh. License: [Apache 2.0](LICENSE).
+The rest was made for this project, as described under AI Usage. License: [Apache 2.0](LICENSE).
