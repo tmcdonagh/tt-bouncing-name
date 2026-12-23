@@ -34,6 +34,10 @@ endif
 # Allow sharing configuration between design and testbench via `include`:
 COMPILE_ARGS 		+= -I$(SRC_DIR)
 
+# The name of the design, from info.yaml:
+TOP_MODULE := $(shell sed -n 's/^ *top_module: *"\([^"]*\)".*/\1/p' ../info.yaml)
+COMPILE_ARGS += -DTOP_MODULE=$(TOP_MODULE)
+
 ifeq ($(WAVES),1)
 COMPILE_ARGS += -DWAVES
 endif

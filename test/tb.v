@@ -32,8 +32,8 @@ module tb ();
   wire VGND = 1'b0;
 `endif
 
-  // The design. This name has to match top_module in info.yaml:
-  tt_um_tmcdonagh_bouncing_name user_project (
+  // The design. The Makefile gets its name from top_module in info.yaml.
+  `TOP_MODULE user_project (
 
       // Include power ports for the Gate Level test:
 `ifdef GL_TEST

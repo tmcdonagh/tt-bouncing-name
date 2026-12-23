@@ -1,20 +1,16 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+A name moves diagonally over a 640x480 VGA picture and turns round at the edges. Every edge gives it the next of six colors. When it hits a corner exactly, the background lights up for about a second.
+
+There is no picture memory. For every pixel, the design works out whether that pixel is part of the name while the monitor is drawing it. The letters are constants, so only the letters in the name become logic.
 
 ## How to test
 
-Explain how to use your project
+Give it a 25.175 MHz clock (25 MHz also works on most monitors), connect a VGA monitor and reset it. The name starts in the top left corner and moves down and to the right.
+
+`ui[0]` and `ui[1]` set the speed, from 1 pixel per picture (both off) to 4 (both on).
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+- [Tiny VGA Pmod](https://github.com/mole99/tiny-vga) on the output pins
+- VGA monitor
